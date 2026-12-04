@@ -1986,5 +1986,19 @@
     "escrow_micro": 1593974,
     "fee_pressure_micro": 176000,
     "source": "docs/snapshot.json"
+  },
+  {
+    "t": "2026-12-04T21:46:46Z",
+    "network": "testnet",
+    "keeper_app": 769891898,
+    "round": 69901085,
+    "listed": 36,
+    "ontime": 2,
+    "delayed": 2,
+    "grounded": 31,
+    "skipped": 1,
+    "escrow_micro": 1589974,
+    "fee_pressure_micro": 176000,
+    "source": "docs/snapshot.json"
   }
 ]
