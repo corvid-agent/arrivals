@@ -2448,5 +2448,19 @@
     "escrow_micro": 1469974,
     "fee_pressure_micro": 176000,
     "source": "docs/snapshot.json"
+  },
+  {
+    "t": "2027-01-02T02:22:58Z",
+    "network": "testnet",
+    "keeper_app": 769891898,
+    "round": 70802019,
+    "listed": 36,
+    "ontime": 1,
+    "delayed": 2,
+    "grounded": 32,
+    "skipped": 1,
+    "escrow_micro": 1469974,
+    "fee_pressure_micro": 176000,
+    "source": "docs/snapshot.json"
   }
 ]
